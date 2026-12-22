@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f4f9;
+}
+
+.container {
+    width: 700px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #7fb8cc;
+    border-top: 5px solid #0f8aa8;
+}
+
+h1, h2 {
+    color: #0f8aa8;
+}
+
+h1 {
+    text-align: center;
+}
+
+a {
+    color: #0b5ea8;
+}
+
+fieldset {
+    margin-bottom: 15px;
+    border: 1px solid #7fb8cc;
+    background-color: #f3fafc;
+}
+
+legend {
+    color: #0b5ea8;
+    font-weight: bold;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 6px;
+}
+
+th {
+    background-color: #0f8aa8;
+    color: white;
+}
+
+table[border="1"] td, table[border="1"] th {
+    border: 1px solid #7fb8cc;
+}
+
+input, select, textarea {
+    margin-bottom: 4px;
+}
+
+input[type="submit"], input[type="reset"] {
+    background-color: #0f8aa8;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+input[type="submit"]:disabled {
+    background-color: #aab8bf;
+    cursor: not-allowed;
+}
